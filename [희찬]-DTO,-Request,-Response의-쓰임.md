@@ -1,17 +1,25 @@
-### Request
+### 🤢 문제발생
+
+각 Layer 간에 DTO 들이 적절하게 사용되고 있는지 의문이 들기 시작했다.
+
+그래서 확실하게 DTO가 어떤 역할을 하고 사용되는지 기준을 정하려고 한다.
+
+### 😜 해결방안
+
+#### Request
 * client에서 전달 받는 값
 * validation 역할
 
 
-### DTO
+#### DTO
 * 비즈니스적으로 유효한 값
 
 
-### Response
+#### Response
 * 비즈니스 로직에서 나온 결과 값
 
 
-### example
+#### example
 
 > 성명을 성과 이름으로 나누어 받는 경우
 ```java
