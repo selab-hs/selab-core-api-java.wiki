@@ -7,7 +7,7 @@
 ### 😜 해결방안
 
 #### Request
-* client에서 전달 받는 값
+* front에서 전달 받는 값
 * validation 역할
 
 
