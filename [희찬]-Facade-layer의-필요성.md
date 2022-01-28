@@ -21,4 +21,4 @@ post service에서 post를 생성한다고 할 때, member의 정보와 board의
 
 post를 생성한다고 가정하면, controller에서 정보를 받고 facade layer로 전달하여, 각 service를 호출하여, 로직을 수행하고 나온 결과 값을 종합하여, post service로 보내는 것이다.
 
-이렇게 된다면, post facade layer에서만 다른 도메인의 service들이 사용되고, post service에서는 오직 post가 관련된 일만 할 수 있으므로 의존성을 낮춰줄 수 있다.
+이렇게 된다면, post facade layer에서만 다른 도메인의 service들이 사용되고, post service에서는 오직 post가 관련된 일만 할 수 있으므로 의존성을 낮춰줄 수 있게 된다.
